@@ -226,7 +226,7 @@
      déduite du nom du stage et de l'année de ses dates, sinon les dates elles-mêmes */
   function periodeStage() {
     if (d.periode) { return d.periode; }
-    var saison = /toussaint|noël|noel|hiver|printemps|pâques|paques|été|ete|automne/i.exec(d.formule || '');
+    var saison = /toussaint|noël|noel|hiver|février|fevrier|printemps|pâques|paques|été|ete|automne/i.exec(d.formule || '');
     var an = /\b(20\d{2})\b/.exec(d.creneau || '');
     if (saison && an) {
       var mot = saison[0].charAt(0).toUpperCase() + saison[0].slice(1).toLowerCase();
