@@ -478,8 +478,21 @@ section[id],[id="accueil"]{scroll-margin-top:calc(var(--nav-h) + 8px)}
 
 .stages-note{margin-top:28px;font-size:13.5px;color:var(--texte-2);max-width:60ch}
 
+/* une période de vacances, au-dessus de ses semaines */
+.stages-periode{
+  display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;
+  font-size:clamp(20px,2.6vw,24px);
+  padding-bottom:12px;margin-bottom:18px;border-bottom:1px solid var(--texte);
+}
+.stages-periode span{
+  font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--accent);
+}
+.grille-stages + .stages-periode{margin-top:44px}
+
 @media (max-width:960px){
   .grille-stages{grid-template-columns:1fr;max-width:440px;margin:0 auto}
+  .stages-periode{max-width:440px;margin-left:auto;margin-right:auto}
   .stages-tete{margin-bottom:32px}
 }
 

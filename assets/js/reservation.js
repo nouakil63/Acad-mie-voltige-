@@ -6,8 +6,10 @@
   'use strict';
 
   var STAGES = [
-    { nom: 'Stage de la Toussaint — semaine 1, 6–14 ans', periode: 'Toussaint 2026', dates: 'Du 19 au 24 octobre 2026', prix: 840 },
-    { nom: 'Stage de la Toussaint — semaine 2, 6–14 ans', periode: 'Toussaint 2026', dates: 'Du 26 au 31 octobre 2026', prix: 840 }
+    { nom: 'Stage de février — semaine 1, 6–14 ans', periode: 'Février 2027', dates: 'Du 7 au 13 février 2027', prix: 840 },
+    { nom: 'Stage de février — semaine 2, 6–14 ans', periode: 'Février 2027', dates: 'Du 14 au 20 février 2027', prix: 840 },
+    { nom: 'Stage de printemps — semaine 1, 6–14 ans', periode: 'Printemps 2027', dates: 'Du 4 au 10 avril 2027', prix: 840 },
+    { nom: 'Stage de printemps — semaine 2, 6–14 ans', periode: 'Printemps 2027', dates: 'Du 11 au 17 avril 2027', prix: 840 }
   ];
 
   var form = document.getElementById('form-resa');
